@@ -4,7 +4,6 @@ Hi! I am Asmita, and I am currently in Class 11. This repository documents my da
 
 ## 🎯 My Goals
 - Understand Python basics (Variables, Data Types, Loops, Functions)
-- Practice Class 11 Computer Science / IP syllabus programs
 - Build small beginner-friendly projects
 
 ## 📂 Programs Added So Far
